@@ -1,0 +1,1 @@
+{"type": "summary", "mode": "search", "index": "graph", "split": "test", "build": {"M": 16}, "search": {"expansions": 128}, "build_ms": 959.3539, "queries": 40, "repetitions": 3, "ann_recall10": 0.9600000000000002, "file_hit5": 0.425, "search_p50_ms": 0.6643, "search_p95_ms": 0.9241349999999998, "workflow_p50_ms": 1.4022999999999999}
